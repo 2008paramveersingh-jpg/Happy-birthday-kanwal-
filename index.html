@@ -19,7 +19,30 @@ section{padding:58px 0;scroll-margin-top:65px}.panel{background:#fffefa;border:1
 .end{text-align:center;padding:48px 24px;border:1px solid #eee4e8;border-radius:8px;background:linear-gradient(135deg,#f8f3f5,#fffdfa)}footer{text-align:center;padding:40px 15px;color:#a28da1;font:12px Arial,sans-serif}
 .spark{position:fixed;pointer-events:none;z-index:0;color:#d5b2cc;animation:float 12s ease-in-out infinite;opacity:.25}@keyframes float{50%{transform:translateY(-24px) rotate(12deg)}}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(max-width:650px){main{padding:12px}.gallery{grid-template-columns:repeat(2,1fr)}.photo{height:210px}.gifts{grid-template-columns:repeat(2,1fr)}.top{gap:11px;font-size:10px}.subtitle{font-size:16px}.video-grid{grid-template-columns:1fr}.video-grid figure:last-child{grid-column:auto}}
-@media(max-width:390px){.gallery{grid-template-columns:1fr}.photo{height:250px}}
+@media(max-width:390px){.gallery{grid-template-columns:1fr}.photo{height:250px}}{}
+  
+/* Photo display improvement */
+.photo {
+  width: 100%;
+  height: auto;
+  max-width: 420px;
+  margin: 15px auto;
+  padding: 10px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 10px;
+  }
+                                                                       
 </style>
 </head>
 <body>
@@ -43,11 +66,7 @@ section{padding:58px 0;scroll-margin-top:65px}.panel{background:#fffefa;border:1
 <div class="gallery">
 <div><div class="photo"><img src="photo1.webp" alt="Kanwal memory 1" onerror="this.remove();this.parentElement.textContent='Add photo1.jpg here 🤍'"></div><div class="caption">A smile worth remembering</div></div>
 <div><div class="photo"><img src="photo2.webp" alt="Kanwal memory 2" onerror="this.remove();this.parentElement.textContent='Add photo2.jpg here 🌷'"></div><div class="caption">A little moment of joy</div></div>
-<div><div class="photo"><img src="photo2.webp" alt="Kanwal memory 3" onerror="this.remove();this.parentElement.textContent='Add photo3.jpg here ✨'"></div><div class="caption">Simply you</div></div>
-<div><div class="photo"><img src="photo1.webp" alt="Kanwal memory 4" onerror="this.remove();this.parentElement.textContent='Add photo4.jpg here 🦋'"></div><div class="caption">A moment to keep</div></div>
-<div><div class="photo"><img src="photo2.webp" alt="Kanwal memory 5" onerror="this.remove();this.parentElement.textContent='Add photo5.jpg here 💜'"></div><div class="caption">A beautiful memory</div></div>
-<div><div class="photo"><img src="photo1.webp" alt="Kanwal memory 6" onerror="this.remove();this.parentElement.textContent='Add photo6.jpg here 🤍'"></div><div class="caption">One for the memory box</div></div>
-</div></section>
+<</div></section>
 
 <section><div class="panel center"><div class="tiny">press play when you're ready</div><h2>A little <span class="script">video memory</span> 🎞️</h2><p class="subtitle">A few seconds can hold so many feelings.</p>
 <div class="video-grid">
@@ -89,7 +108,7 @@ section{padding:58px 0;scroll-margin-top:65px}.panel{background:#fffefa;border:1
 <button class="btn" onclick="document.getElementById('finale').classList.toggle('show')">A final little surprise 💜</button>
 <div class="reveal" id="finale">Happy Birthday, Kanwal Ji! 🌷 May this new chapter be full of light, laughter, good health, success and memories you'll love looking back on. You deserve all the beautiful things. 🤍🦋✨</div></div></section>
 </main>
-<footer><div style="font-size:25px">🤍 ✨ 🦋</div><p>Made with care, just to make your day a little more special.</p><span class="script">Some wishes are small pages. Some feelings are bigger than words.</span></footer>
+<footer><div style="font-size:25px">🤍 ✨ 🦋</div><p>Made with care, just to makei words.</span></footer>
 <script>
 function reveal(id){document.querySelectorAll('.reveal').forEach(x=>{if(x.id!==id)x.classList.remove('show')});document.getElementById(id).classList.toggle('show')}
 for(let i=0;i<18;i++){let s=document.createElement('span');s.className='spark';s.textContent=['✧','✦','♡','⋆'][i%4];s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';s.style.fontSize=(12+Math.random()*16)+'px';s.style.animationDelay=(-Math.random()*8)+'s';document.body.appendChild(s)}
